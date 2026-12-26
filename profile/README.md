@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Motion Labs: research and tools, open source" width="100%">
+<img src="banner.svg" alt="Motion Labs: research and tools, open source" width="100%">
 
 <br><br>
 
